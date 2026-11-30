@@ -198,7 +198,7 @@ ribbon_display: no
         <li><strong>+37.5%</strong> success on stacking vs. π<sub>0</sub></li>
         <li><strong>Up to 5×</strong> lower inference latency</li>
       </ul>
-      <p class="gr-papers"><span class="gr-venue">IROS 2026</span> <a href="https://arxiv.org/abs/2602.20659">arXiv</a></p>
+      <p class="gr-papers"><span class="gr-venue">IROS 2026</span> <a href="https://doi.org/10.1109/IROS61738.2026.11776208">Paper</a> · <a href="https://arxiv.org/abs/2602.20659">arXiv</a></p>
     </div>
   </div>
 

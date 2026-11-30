@@ -68,6 +68,10 @@ layout: home
         <!-- ===== SET 1 (original items) ===== -->
         <div class="news-ticker__item">
           <span class="news-ticker__date">Nov 2026</span>
+          <span class="news-ticker__text">Two papers published at IEEE/RSJ IROS 2026, Pittsburgh: recursive-belief vision-language-action models, and experience-driven reasoning for robots adapting to adversity in the wild.</span>
+        </div>
+        <div class="news-ticker__item">
+          <span class="news-ticker__date">Nov 2026</span>
           <span class="news-ticker__text">Journal paper on multi-modal perception and prediction for lane-free traffic published in IEEE Access.</span>
         </div>
         <div class="news-ticker__item">
@@ -160,6 +164,10 @@ layout: home
         </div>
 
         <!-- ===== SET 2 (exact duplicate for seamless loop) ===== -->
+        <div class="news-ticker__item">
+          <span class="news-ticker__date">Nov 2026</span>
+          <span class="news-ticker__text">Two papers published at IEEE/RSJ IROS 2026, Pittsburgh: recursive-belief vision-language-action models, and experience-driven reasoning for robots adapting to adversity in the wild.</span>
+        </div>
         <div class="news-ticker__item">
           <span class="news-ticker__date">Nov 2026</span>
           <span class="news-ticker__text">Journal paper on multi-modal perception and prediction for lane-free traffic published in IEEE Access.</span>

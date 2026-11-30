@@ -148,7 +148,7 @@ ribbon_display: no
       <h3>Don't Fool Me Twice: learning from adversity</h3>
       <p>Some hazards only show up through experience: a fan that pushes a drone off course, or a surface that makes a wheel slip. When the robot drifts from its intended path, it describes what happened, asks a vision-language model what in the scene could have caused it, and stores the disturbance as a learned region in a semantic map. Next time, it plans around it.</p>
       <p class="gr-stat"><strong>Few-shot</strong> learning of new hazards, validated in simulation and on hardware across robot types</p>
-      <p class="gr-papers"><span class="gr-venue">IROS 2026</span> <a href="https://arxiv.org/abs/2605.31119">arXiv</a></p>
+      <p class="gr-papers"><span class="gr-venue">IROS 2026</span> <a href="https://doi.org/10.1109/IROS61738.2026.11776851">Paper</a> · <a href="https://arxiv.org/abs/2605.31119">arXiv</a></p>
     </div>
   </div>
 

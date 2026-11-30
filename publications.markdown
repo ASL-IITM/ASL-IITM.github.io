@@ -51,6 +51,8 @@ ribbon_display: yes
 <details open>
 <summary>Click to expand</summary>
 <ol> 
+<li> Ravie, N. S., Jong, A., Jain, K., Liu, J., Alama, O., Sebastian, B., and Scherer, S., "Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning", 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 15596-15603. <a href="https://doi.org/10.1109/IROS61738.2026.11776851">DOI: 10.1109/IROS61738.2026.11776851</a></li>
+<li> Bagaria, V., Patel, N., and Sebastian, B., "Recursive Belief Vision Language Action Models", 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 11275-11282. <a href="https://doi.org/10.1109/IROS61738.2026.11776208">DOI: 10.1109/IROS61738.2026.11776208</a></li>
 <li> R., Anantharaam, Sebastian, B., and Varghese, K., "Assessment of Motion Planning Complexity for Rebar Placement Tasks Capturing Geometric, Spatial and Computational Aspects", 43rd International Symposium on 
 Automation and Robotics in Construction (ISARC 2026), Singapore, 2026. <a href="https://doi.org/10.22260/ISARC2026/0017">DOI: 10.22260/ISARC2026/0017</a></li>
 <li> B., M.S., Dileep, D.S., Sebastian, B., and Vanajakshi, L., "Fusion of Geometric and Kinematic Features for LiDAR-Based Vehicle Classification", 2026 IEEE Applied Sensing Conference (APSCON), Delhi, India, 2026. <a href="https://doi.org/10.1109/APSCON68325.2026.11497160">DOI: 10.1109/APSCON68325.2026.11497160</a></li>
