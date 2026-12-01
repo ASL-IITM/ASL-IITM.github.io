@@ -24,7 +24,7 @@ ribbon_display: no
     <p>A team is only useful if its members can share space safely. So we start with coordination, carry it into settings where traffic rules matter, and then build towards robots that physically work together on one task.</p>
   </div>
   <div class="gr-hero__media">
-    {% include loop-video.html class="gr-loop--trim-top" src="/videos/multi_agent/three_robot_planning.mp4" poster="/videos/multi_agent/three_robot_planning.jpg" alt="Three small robots moving through a walled arena, with their planned paths drawn on a map" caption="Three robots planning decentralised, collision-free paths through a shared arena: planned paths (left), overhead camera (right)." %}
+    {% include loop-video.html class="gr-loop--free" src="/videos/multi_agent/warehouse_system.mp4" poster="/videos/multi_agent/warehouse_system.jpg" alt="Simulated warehouse in which several robots pick up and deliver goods between shelves, giving way to each other and re-planning when one falls behind" caption="The system we are building towards, shown in simulation: robots in a warehouse are assigned tasks, pass each other without a central controller, and re-plan when one falls behind." %}
   </div>
 </div>
 
@@ -47,11 +47,14 @@ ribbon_display: no
 
   <div class="gr-work">
     <div class="gr-work__media">
-      {% include youtube-video.html id="fLK-2ZWy34o" title="Decentralized multi-agent motion planning" quality="sddefault" %}
+      {% include loop-video.html class="gr-loop--trim-top" src="/videos/multi_agent/three_robot_planning.mp4" poster="/videos/multi_agent/three_robot_planning.jpg" alt="Three small robots moving through a walled arena, with their planned paths drawn on a map" caption="Three TurtleBot 3s planning decentralised, collision-free paths through a shared arena: planned paths (left), overhead camera (right)." %}
+      <div class="gr-actions">
+        {% include youtube-video.html id="fLK-2ZWy34o" title="Decentralized multi-agent motion planning" %}
+      </div>
     </div>
     <div class="gr-work__text">
       <h3>Decentralised motion planning</h3>
-      <p>Each robot plans its own path and shares just enough with its neighbours to avoid conflicts. Because there is no central planner, adding robots does not slow the team down, and the team keeps working if one robot drops out. We have tested this in simulation and on small robots in a walled arena, as shown at the top of this page.</p>
+      <p>Each robot plans its own path and shares just enough with its neighbours to avoid conflicts. Because there is no central planner, adding robots does not slow the team down, and the team keeps working if one robot drops out. We have tested this in simulation and on small robots in a walled arena, as shown in the clip.</p>
 
       <h3>Task scheduling with time-space networks</h3>
       <p>Before robots can move, someone has to decide which robot does which task, and in what order. We model the workspace as a network across both space and time. This gives schedules that assign tasks and plan routes together, without robots queueing for the same corridor.</p>
@@ -137,7 +140,7 @@ ribbon_display: no
     <div class="gr-app-feature__text">
       <p class="gr-kicker">Hardware</p>
       <h3>A fleet for multi-robot experiments</h3>
-      <p><strong>Three TurtleBot 3 robots.</strong> Each carries an AprilTag on top so an overhead camera can track the whole team. They run the decentralised planning experiments in the walled arena shown at the top of this page.</p>
+      <p><strong>Three TurtleBot 3 robots.</strong> Each carries an AprilTag on top so an overhead camera can track the whole team. They run the decentralised planning experiments in the walled arena shown under Coordinate above.</p>
       <p><strong>Four myAGV robots from Elephant Robotics.</strong> Compact automated guided vehicles with omnidirectional mecanum wheels, which let us take coordination and cooperative transport to a larger team.</p>
     </div>
   </div>

@@ -614,52 +614,7 @@ $gr-accent-soft: #eef3fd;
   font-size: 0.95rem;
   color: $grey-color-dark;
   line-height: 1.5;
-  margin-bottom: 0.8rem;
-}
-
-.area-card__steps {
-  list-style: none;
-  margin: 0 0 0.9rem;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  counter-reset: step;
-
-  li {
-    margin: 0;
-    counter-increment: step;
-  }
-
-  a {
-    display: inline-block;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 0.2rem 0.6rem;
-    border-radius: 999px;
-    background: $gr-accent-soft;
-    color: $brand-color;
-
-    &::before {
-      content: counter(step, decimal-leading-zero) " ";
-      font-weight: 700;
-      opacity: 0.6;
-    }
-
-    &:hover {
-      background: $brand-color;
-      color: #fff;
-      text-decoration: none;
-    }
-  }
-
-  // arrows between steps
-  li:not(:last-child)::after {
-    content: "\2192";
-    margin-left: 0.35rem;
-    color: $grey-color;
-    font-size: 0.8rem;
-  }
+  margin-bottom: 1rem;
 }
 
 .area-card__foot {
@@ -775,4 +730,11 @@ $gr-accent-soft: #eef3fd;
   aspect-ratio: 16 / 9;
   object-fit: contain;
   background: #fff;
+}
+
+// Clip shown at its own aspect ratio (e.g. a wider-than-16:9 hero)
+.gr-loop--free video {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: fill;
 }
