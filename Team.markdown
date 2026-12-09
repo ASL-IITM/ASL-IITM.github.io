@@ -45,7 +45,7 @@ ribbon_display: yes
     {% include team-member.html name="Sanker Dev" photo="/images/students/sanker.jpg" role="" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/sanker-dev-p-68761b177/" %}
     {% include team-member.html name="Satyam Singh" photo="/images/students/satyam.jpg" role="" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/satyam-singh-0a6b7525a/" %}
     {% include team-member.html name="Dipshikha Hazari" photo="/images/students/Dipshika.jpg" role="" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/dipshikha-hazari-9878b2228/" %}
-    {% comment %} {% include team-member.html name="Komal" photo="/images/students/Komal.jpeg" role="" dept="School of Interdisciplinary Studies, IIT Madras" linkedin="https://www.linkedin.com/in/komal012/" %} {% endcomment %}
+    {% include team-member.html name="Komal" photo="/images/students/Komal.jpeg" role="" dept="School of Interdisciplinary Studies, IIT Madras" linkedin="https://www.linkedin.com/in/komal012/" %}
     {% include team-member.html name="Asif Ali" photo="/images/students/asif.jpeg" role="" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/asifalitp/" %}
     {% include team-member.html name="Athira" photo="/images/students/Athira.jpg" role="" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/athira-babu-m-b-2001" %}
   </div>
