@@ -77,16 +77,16 @@ ribbon_display: yes
 
   <h4>M.Tech Scholars</h4>
   <ul>
-    <li><a href="https://in.linkedin.com/in/anantharaam-r-821762229">Anantharaam R</a></li>
-    <li><a href="https://www.linkedin.com/in/shashwat-kant-66b94a179/">Shashwat Kant</a></li>
+    <li><a href="https://in.linkedin.com/in/anantharaam-r-821762229">Anantharaam R</a><span class="alumni-section__job">Doctoral Researcher, DISCLab, NTU Singapore</span></li>
+    <li><a href="https://www.linkedin.com/in/shashwat-kant-66b94a179/">Shashwat Kant</a><span class="alumni-section__job">Senior Engineer, L&amp;T Construction</span></li>
   </ul>
 
   <h4>Interns & Project Assistants</h4>
   <ul>
     <li><a href="https://www.linkedin.com/in/prithvi-raj-baskar-97100a216/">Prithvi Raj B</a></li>
-    <li><a href="https://www.linkedin.com/in/winston-doss-3b126a226/">Winston Doss</a></li>
-    <li><a href="https://www.linkedin.com/in/diya-s-dileep-b43a23232/">Diya S Dileep</a></li>
-    <li><a href="https://www.linkedin.com/in/gowrynandaps/">Gowrynanda P S</a></li>
+    <li><a href="https://www.linkedin.com/in/winston-doss-3b126a226/">Winston Doss</a><span class="alumni-section__job">Graduate Student Researcher, The AirLab, Carnegie Mellon University</span></li>
+    <li><a href="https://www.linkedin.com/in/diya-s-dileep-b43a23232/">Diya S Dileep</a><span class="alumni-section__job">MS Student, Department of Aerospace Engineering, IIT Madras</span></li>
+    <li><a href="https://www.linkedin.com/in/gowrynandaps/">Gowrynanda P S</a><span class="alumni-section__job">Doctoral Student, EPFL</span></li>
   </ul>
 </div>
 
