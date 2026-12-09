@@ -14,8 +14,8 @@ ribbon_display: yes
   { % include team-member.html name="Full Name" photo="/images/students/photo.jpg" role="Research Topic" dept="Department of Engineering Design, IIT Madras" linkedin="https://www.linkedin.com/in/username/" % }
 
   HOW TO ADD AN ALUMNUS:
-  Add a <li> inside the appropriate <ul> in the Alumni section:
-  <li><a href="https://www.linkedin.com/in/username/">Full Name</a></li>
+  Add a <li> inside the appropriate <ul> in the Alumni section. The job line (first position after the lab) is optional:
+  <li><a href="https://www.linkedin.com/in/username/">Full Name</a><span class="alumni-section__job">Role, Organisation</span></li>
 -->
 
 <div class="team-section">
@@ -66,13 +66,13 @@ ribbon_display: yes
 
   <h4>MS Scholars</h4>
   <ul>
-    <li><a href="https://www.linkedin.com/in/durva-gaikwad-48a36120a/">Durva Gaikwad</a></li>
-    <li><a href="https://www.linkedin.com/in/shreyash-gadgil/">Shreyash Gadgil</a></li>
-    <li><a href="https://www.linkedin.com/in/eshant-jha-b6a29a116/">Eshant Jha</a></li>
-    <li><a href="https://www.linkedin.com/in/manali-jain-iitmadras/">Manali Jain</a></li>
-    <li><a href="https://www.linkedin.com/in/joseph-joshy-robotics/">Joseph Joshy</a></li>
-    <li><a href="https://www.linkedin.com/in/santhoshraokotha/">Santhosh Rao Kotha</a></li>
-    <li><a href="https://www.linkedin.com/in/munisrinivas/">Muni Srinivas</a></li>
+    <li><a href="https://www.linkedin.com/in/durva-gaikwad-48a36120a/">Durva Gaikwad</a><span class="alumni-section__job">Post Graduate Trainee Engineer, Bajaj Auto Ltd</span></li>
+    <li><a href="https://www.linkedin.com/in/shreyash-gadgil/">Shreyash Gadgil</a><span class="alumni-section__job">Principal Engineer, Robotics (Integration), TIH-IoT</span></li>
+    <li><a href="https://www.linkedin.com/in/eshant-jha-b6a29a116/">Eshant Jha</a><span class="alumni-section__job">Researcher, Addverb</span></li>
+    <li><a href="https://www.linkedin.com/in/manali-jain-iitmadras/">Manali Jain</a><span class="alumni-section__job">Advanced Software Engineer, Aptiv</span></li>
+    <li><a href="https://www.linkedin.com/in/joseph-joshy-robotics/">Joseph Joshy</a><span class="alumni-section__job">Executive Engineer Trainee, NTPC Limited</span></li>
+    <li><a href="https://www.linkedin.com/in/santhoshraokotha/">Santhosh Rao Kotha</a><span class="alumni-section__job">Post Graduate Engineer Trainee, Ola Electric</span></li>
+    <li><a href="https://www.linkedin.com/in/munisrinivas/">Muni Srinivas</a><span class="alumni-section__job">Engineer, Ashok Leyland</span></li>
   </ul>
 
   <h4>M.Tech Scholars</h4>

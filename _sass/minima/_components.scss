@@ -114,7 +114,16 @@
   li {
     margin-bottom: 0.4rem;
     font-size: 0.95rem;
+    break-inside: avoid;
   }
+}
+
+// First position after leaving the lab, shown under the alumnus's name
+.alumni-section__job {
+  display: block;
+  font-size: 0.85rem;
+  color: $grey-color;
+  line-height: 1.35;
 }
 
 .partners-grid {
