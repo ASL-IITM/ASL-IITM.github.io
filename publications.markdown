@@ -89,6 +89,7 @@ Automation and Robotics in Construction (ISARC 2026), Singapore, 2026. <a href="
 <details open>
 <summary>Click to expand</summary>
 <ol>
+<li> Sebastian, B., "Biped Walking Robot with Tail", Indian Design Application No. 529762-001, December 11, 2026.</li>
 <li> Sebastian, B., Gadgil, S., Gaikwad, D., Dubey, A., Upadhyay, A., "Battery Disassembly System", Indian Patent Application No. 202341051709, July 10, 2026.</li>
 <li> Sebastian, B., Gadgil, S., Dubey, A., Upadhyay, A., "System And Method for Prediction of Grasping Position of Robotic Gripping Mechanism on an Object", Indian Patent Application No. 202441057093, January 30, 2026.</li>
 <li> Patel, N., Sebastian, B., Jayaganthan, R., Bagaria, V., Grampurohit, N., "System and Method for LLM-Based Autonomous Robot Task Planning and Feasibility Validation", Indian Patent Application No. 202541133628, January 9, 2026.</li>
