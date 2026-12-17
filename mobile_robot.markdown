@@ -93,7 +93,7 @@ ribbon_display: no
       <h3>Following a person through occlusions</h3>
       <p>The robot tracks a chosen person by fusing camera-based tracking with 2D LiDAR clusters. When that person disappears behind others, the robot does not stop. It uses the building's walking lanes to predict where they could have gone, such as straight on or turning at an intersection, and keeps following until it sees them again.</p>
       <p class="gr-stat"><strong>71.4%</strong> reacquisition after occlusions of up to 7 s in crowded corridors</p>
-      <p class="gr-papers"><span class="gr-venue">arXiv 2026</span> <a href="https://arxiv.org/abs/2609.07091">Paper</a></p>
+      <p class="gr-papers"><span class="gr-venue">ACRA 2026</span> <a href="https://ssl.linklings.net/conferences/acra/acra2026_proceedings/views/includes/files/pap101s2.pdf">Paper</a> · <a href="https://arxiv.org/abs/2609.07091">arXiv</a></p>
 
       <h3>Map-informed, human-aware navigation</h3>
       <p>We combine multi-hypothesis predictions of people's paths with a topological map of the building. The robot spots likely conflicts at bottlenecks such as corridor intersections and yields in advance, using Safe Interval Path Planning with an A* global planner. Tracking and estimation of nearby people feed directly into the planner.</p>
