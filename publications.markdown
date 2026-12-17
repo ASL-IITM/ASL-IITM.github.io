@@ -51,6 +51,7 @@ ribbon_display: yes
 <details open>
 <summary>Click to expand</summary>
 <ol> 
+<li> Gupta, S., Gideon, D., Loke, S. W., Lee, K., and Sebastian, B., "Human-Aware Target Tracking and Navigation: Fusing Kinematic State Estimation with Structural Map Constraints", Australasian Conference on Robotics and Automation (ACRA 2026), Canberra, Australia, 2026. <a href="https://ssl.linklings.net/conferences/acra/acra2026_proceedings/views/includes/files/pap101s2.pdf">Available online</a></li>
 <li> Ravie, N. S., Jong, A., Jain, K., Liu, J., Alama, O., Sebastian, B., and Scherer, S., "Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning", 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 15596-15603. <a href="https://doi.org/10.1109/IROS61738.2026.11776851">DOI: 10.1109/IROS61738.2026.11776851</a></li>
 <li> Bagaria, V., Patel, N., and Sebastian, B., "Recursive Belief Vision Language Action Models", 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 11275-11282. <a href="https://doi.org/10.1109/IROS61738.2026.11776208">DOI: 10.1109/IROS61738.2026.11776208</a></li>
 <li> R., Anantharaam, Sebastian, B., and Varghese, K., "Assessment of Motion Planning Complexity for Rebar Placement Tasks Capturing Geometric, Spatial and Computational Aspects", 43rd International Symposium on 
